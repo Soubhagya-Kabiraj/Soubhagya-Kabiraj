@@ -76,7 +76,9 @@ I love transforming raw concepts into robust, production-grade applications — 
 
 ---
 
-## Developer Journey
+<div align=center>
+  
+## 💻 Dev Journey Log
 
 ```mermaid
 timeline
@@ -94,6 +96,8 @@ timeline
         Cloud & DevOps : Me
         System Design : Me
 ```
+
+</div>
 
 ---
 
