@@ -76,6 +76,27 @@ I love transforming raw concepts into robust, production-grade applications — 
 
 ---
 
+## Developer Journey
+
+```mermaid
+timeline
+    title dev_journey.log
+    section Foundation
+        Started Coding : Me
+        Learned C/C++ : Me
+        Mastered DSA : Me
+    section Web Development
+        HTML/CSS/JS : Me
+        React & Backend : Me
+        Full Stack Projects : Me
+    section Advanced
+        Gen AI & LLM : Me
+        Cloud & DevOps : Me
+        System Design : Me
+```
+
+---
+
 <div align="center">
 
 ## 🚀 Featured Projects 
